@@ -6,7 +6,7 @@ A Power BI report on in-store sales for EmporiUm, a student bookstore. It covers
 
 - [Power BI report](https://app.powerbi.com/groups/me/reports/fcb0a362-503e-43b1-89fe-6ef8a17a036e/6a7f4276200ec9953072?experience=power-bi)
 - [Presentation slides](Khan_Capstone3_Presentation.pptx)
-- Video recording: ADD VIDEO LINK HERE
+- [10 Minute Presentation](https://drive.google.com/file/d/142SNwi6hmKvucv5_fX14mqR5J7ChkhJ/view?usp=drive_link)
 
 ## Steps
 
